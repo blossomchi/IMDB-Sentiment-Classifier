@@ -1,0 +1,3 @@
+Model,Reviews evaluated,Accuracy,Total inference time (seconds),Average time per review (seconds)
+TF-IDF + Logistic Regression (trained on IMDB),300,0.9066666666666666,0.39248610008507967,0.0013082870002835989
+DistilBERT (pre-trained Hugging Face SST-2),300,0.9,184.93621789989993,0.6164540596663332
